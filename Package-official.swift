@@ -11,8 +11,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "Libbox",
-      url: "https://github.com/TimorYang/sing-box-lib/releases/download/v1.14.7/Libbox-ios-official.xcframework.zip",
-      checksum: "aa8c4f69748f441f0f022333a563ab5ef2504742f728c9d0175750202a3167a8"
+      url: "https://github.com/TimorYang/sing-box-lib/releases/download/v1.14.8/Libbox-ios-official.xcframework.zip",
+      checksum: "55bb626ed8fb186c75449c0cd05fa6e1ce56aa190cf2d2d18ccf58d1cafde582"
     )
   ]
 )
